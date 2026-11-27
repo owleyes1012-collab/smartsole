@@ -228,7 +228,7 @@ nav button.on{color:var(--blue)}
 {
 const $=id=>document.getElementById(id);
 const fmt=n=>Math.round(n).toLocaleString('en-IN');
-let cfg={name:'Ranjeeth',h:170,w:70,goal:10000};
+let cfg={name:'',h:170,w:70,goal:10000};
 try{Object.assign(cfg,JSON.parse(localStorage.getItem('ssapp')||'{}'))}catch(e){}
 const save=()=>{try{localStorage.setItem('ssapp',JSON.stringify(cfg))}catch(e){}};
 
